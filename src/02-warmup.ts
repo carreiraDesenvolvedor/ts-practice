@@ -46,9 +46,13 @@ const byCategory = (products: Product[]): Partial<Record<Category, Product[]>> =
 
 }
 
+const findById = (products: Product[], id: number): Product | undefined => {
+    return products.find((product) => product.id === id)
+}
+
 console.log(`inStock`, inStock(products))
 
-
+console.log('findBy', findById(products, 2))
 
 
 
